@@ -18,6 +18,7 @@ def data(force: bool = typer.Option(False, "--force", help="Re-download even if 
     from vrisk.ingest import gfw, ofac_changes, opensanctions, wayback
 
     opensanctions.download(force=force)
+    opensanctions.download_statements(force=force)
     ofac_changes.download(force=force)
     wayback.download(force=force)
     gfw.download_sample(GFW_SAMPLE_IMOS, force=force)
@@ -66,6 +67,29 @@ def static() -> None:
     typer.echo(f"company_links: {len(cl):,}")
     f = flags.build()
     typer.echo(f"flags: {len(f['flags'])}, paris_mou_wgb: {len(f['wgb'])}, flag_risk: {len(f['flag_risk']):,}")
+
+
+@app.command()
+def behav(download: bool = typer.Option(False, "--download", help="Fetch missing GFW events/presence and DMA days"),
+          force: bool = typer.Option(False, "--force", help="Re-download even if cached")) -> None:
+    """Phase 4: GFW events and presence, DMA strait-transit sample -> events, ais_presence, dma_quality."""
+    from datetime import date
+
+    from vrisk.build import events
+    from vrisk.ingest import dma, gfw
+
+    if download:
+        gfw.download_events(events.gfw_vessel_ids()["vessel_id"].tolist(), force=force)
+        month = date(2022, 1, 1)
+        while month < date.today().replace(day=1):
+            nxt = date(month.year + month.month // 12, month.month % 12 + 1, 1)
+            gfw.presence_by_vessel(month, nxt, force=force)
+            month = nxt
+        dma.download_sample(force=force)
+    out = events.build()
+    ev = out["events"]
+    typer.echo(ev.groupby(["source", "event_type"]).size().to_string())
+    typer.echo(f"ais_presence: {len(out['ais_presence']):,} imo-months, dma_quality: {len(out['dma_quality']):,}")
 
 
 @app.command()

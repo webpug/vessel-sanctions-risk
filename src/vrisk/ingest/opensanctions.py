@@ -13,7 +13,10 @@ from vrisk.config import OS_FEATURE_DATASETS, OS_LABEL_DATASETS, OS_PSC_DATASETS
 
 BASE = "https://data.opensanctions.org/datasets/latest"
 SOURCE = "opensanctions"
-ALL_DATASETS = [*OS_LABEL_DATASETS, *OS_FEATURE_DATASETS, *OS_PSC_DATASETS]
+# EU vessel listings live in eu_journal_sanctions / eu_sanctions_map (eu_fsf has ~2 vessels); press releases date
+# the OFAC fallback; both feed labels and the universe.
+EXTRA_DATASETS = ["eu_journal_sanctions", "eu_sanctions_map", "us_ofac_press_releases"]
+ALL_DATASETS = [*OS_LABEL_DATASETS, *OS_FEATURE_DATASETS, *OS_PSC_DATASETS, *EXTRA_DATASETS]
 
 
 def has_ftm_export(dataset: str) -> bool:
@@ -34,6 +37,12 @@ def download(datasets: list[str] | None = None, force: bool = False) -> dict[str
         else:
             print(f"[opensanctions] {ds}: no entities.ftm.json export, skipped")
     return paths
+
+
+def download_statements(force: bool = False) -> Path:
+    """The `default` collection statements export (~9.4 GB CSV). Phase 3 reads PSC inspections and dated
+    vessel-company relations from it; neither has a per-dataset bulk file."""
+    return fetch(f"{BASE}/default/statements.csv", SOURCE, "default.statements.csv", force=force)
 
 
 def iter_entities(path: Path) -> Iterator[dict]:

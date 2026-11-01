@@ -22,8 +22,10 @@ from vrisk.config import GFW_API_TOKEN
 
 BASE = "https://gateway.api.globalfishingwatch.org/v3"
 SOURCE = "gfw"
-IDENTITY_DATASET = "public-global-vessel-identity:latest"
-PRESENCE_DATASET = "public-global-presence:latest"
+IDENTITY_DATASET = "public-global-vessel-identity:latest"  # resolved to v4.0 when Phase 2 ran (2026-10-18)
+# Pinned: `latest` moved to v5.0 by 2026-10-31, which renames OTHER to OTHER_NON_FISHING; the 2023-26
+# reports were cached from v4.0, so the whole series stays on v4.0.
+PRESENCE_DATASET = "public-global-presence:v4.0"
 EVENT_DATASETS = {
     "encounter": "public-global-encounters-events:latest",
     "loiter": "public-global-loitering-events:latest",
@@ -84,7 +86,13 @@ def presence_by_vessel(start: date, end: date, vessel_types: tuple[str, ...] = (
     params = {"datasets[0]": PRESENCE_DATASET, "date-range": f"{start},{end}", "format": "JSON",
               "temporal-resolution": "ENTIRE", "spatial-aggregation": "true", "spatial-resolution": "LOW",
               "group-by": "VESSEL_ID", "filters[0]": f"vessel_type in ({types})"}
-    data = get("/4wings/report", params, force, body={"geojson": WORLD})
+    # reports cached on 2026-10-18 were requested as `:latest` (then v4.0); reuse them rather than re-fetch
+    legacy = find_cached(SOURCE, _cache_name("/4wings/report", {**params, "datasets[0]": "public-global-presence:latest"},
+                                             {"geojson": WORLD}))
+    if legacy and not force and '"public-global-presence:v4.0"' in legacy.read_text()[:300]:
+        data = json.loads(legacy.read_text())
+    else:
+        data = get("/4wings/report", params, force, body={"geojson": WORLD})
     entries = data.get("entries") or [{}]
     return next(iter(entries[0].values()), [])
 
@@ -93,6 +101,38 @@ def vessel_events(vessel_id: str, event_type: str, start: str, end: str, force: 
     params = {"vessels[0]": vessel_id, "datasets[0]": EVENT_DATASETS[event_type],
               "start-date": start, "end-date": end, "limit": 1000, "offset": 0}
     return get("/events", params, force)
+
+
+EVENTS_START, EVENTS_END = "2022-01-01", "2026-10-31"  # 365 d of history before the first 2023-01 snapshot
+EVENTS_BATCH = 20  # /events rejects more than 20 vessels per request (422 "vessels must be an array")
+
+
+def events_for_vessels(vessel_ids: list[str], event_type: str, start: str = EVENTS_START, end: str = EVENTS_END,
+                       force: bool = False) -> list[dict]:
+    """All events of one type for up to 20 GFW vessel ids, following offset paging."""
+    assert len(vessel_ids) <= EVENTS_BATCH
+    params = {"datasets[0]": EVENT_DATASETS[event_type], "start-date": start, "end-date": end, "limit": 1000}
+    params.update({f"vessels[{i}]": v for i, v in enumerate(vessel_ids)})
+    entries, offset = [], 0
+    while offset is not None:
+        page = get("/events", {**params, "offset": offset}, force)
+        entries += page.get("entries", [])
+        offset = page.get("nextOffset")
+    return entries
+
+
+def download_events(vessel_ids: list[str], event_types: tuple[str, ...] = tuple(EVENT_DATASETS),
+                    force: bool = False) -> None:
+    """Fetch (and cache) every event type for every vessel id, in fixed batches so re-runs hit the cache."""
+    ids = sorted(set(vessel_ids))
+    batches = [ids[i:i + EVENTS_BATCH] for i in range(0, len(ids), EVENTS_BATCH)]
+    for et in event_types:
+        n = 0
+        for k, b in enumerate(batches):
+            n += len(events_for_vessels(b, et, force=force))
+            if k % 50 == 0:
+                print(f"[gfw] {et}: batch {k + 1}/{len(batches)}, {n:,} events so far", flush=True)
+        print(f"[gfw] {et}: {n:,} events", flush=True)
 
 
 def download_sample(imos: list[int], force: bool = False) -> list[dict]:

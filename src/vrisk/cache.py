@@ -109,9 +109,16 @@ def fetch(
                 continue
             resp.raise_for_status()
             tmp = out.with_suffix(out.suffix + ".part")
-            with open(tmp, "wb") as fh:
-                for chunk in resp.iter_content(chunk_size=1 << 20):
-                    fh.write(chunk)
+            try:
+                with open(tmp, "wb") as fh:
+                    for chunk in resp.iter_content(chunk_size=1 << 20):
+                        fh.write(chunk)
+            except (requests.exceptions.ChunkedEncodingError, requests.exceptions.ConnectionError):
+                tmp.unlink(missing_ok=True)  # connection dropped mid-stream: start over
+                if attempt == retries:
+                    raise
+                time.sleep(min(min_interval * 2 ** (attempt + 2), 300))
+                continue
             tmp.rename(out)
             break
     _write_manifest(out, url, params if json_body is None else {**(params or {}), "_body": json_body})

@@ -1,4 +1,4 @@
-.PHONY: data labels universe static features train eval app test figures
+.PHONY: data labels universe static behav features train eval app test figures
 
 data:        ## download raw sources (cached; FORCE=1 to re-fetch)
 	uv run vrisk data $(if $(FORCE),--force,)
@@ -12,11 +12,14 @@ universe:    ## Phase 2: tanker universe (needs GFW_API_TOKEN)
 static:      ## Phase 3: identity, PSC, company links, flag risk
 	uv run vrisk static
 
+behav:       ## Phase 4: GFW events + presence, DMA sample (cached), events table
+	uv run vrisk behav --download
+
 figures:
 	uv run python -m vrisk.eval.label_figures
 
-features:    ## Phases 4-5 (not yet implemented)
-	@echo "features: not implemented yet (Phase 4+)"; exit 1
+features:    ## Phase 5+ (not yet implemented)
+	@echo "features: not implemented yet (Phase 5+)"; exit 1
 
 train:
 	@echo "train: not implemented yet (Phase 6)"; exit 1

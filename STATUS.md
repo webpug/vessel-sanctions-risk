@@ -1,6 +1,6 @@
 # STATUS
 
-_Last updated 2026-10-31. Phases 0–3 are done. **Stopped at the Phase 3 gate**; Phase 4 (behavioural) is next._
+_Last updated 2026-11-01. Phases 0–4 are done and committed. **Stopped at the Phase 4 gate.** Remaining work and open owner decisions are tracked as GitHub issues._
 
 ## Phase 0: scaffold, caching, reference tables (done)
 | Criterion | Status |
@@ -8,8 +8,6 @@ _Last updated 2026-10-31. Phases 0–3 are done. **Stopped at the Phase 3 gate**
 | `make data` downloads OpenSanctions + GFW sample without manual steps | ✅ for OpenSanctions (17 datasets), OFAC SDN Changes 2010–2026, and Wayback CDX. ⏸ GFW sample is skipped cleanly until `GFW_API_TOKEN` is set. |
 | Cache layer `data/raw/<source>/<date>/`, no re-fetch without `--force` | ✅ `src/vrisk/cache.py`, with a `_manifest.jsonl` per download, per-host throttle, retry/backoff on 429/5xx, and robots.txt checks. Tested. |
 | Reference tables committed with citations | ✅ draft. `flags.csv`: ITF FOC list verified against itfseafarers.org on 2026-10-18 (48 registries). Fraud-registry rows are **draft** pending IMO LEG documents (Phase 3). `imo_member` and Paris MoU columns are TODO (Phase 3). `ports_of_interest.csv`, `sts_zones.geojson`, `choke_points.geojson`: generous hand-drawn boxes with a citation per feature; coordinates are approximate. |
-
-Repo note: `git init` done, nothing committed yet.
 
 ## Phase 1: labels (done)
 | Criterion | Result |
@@ -91,17 +89,63 @@ Validation: OFAC-changes dates match press-release dates exactly for 95% of vess
 
 **Coverage-leakage rule (new):** UA-derived links (owner/manager/P&I) exist only for vessels Ukraine has listed, so their presence alone reveals list membership. They may be used at snapshot t only if that vessel's UA listing was known at t (Wayback first capture ≤ t). They belong to the `lead_` family, not `static_`. The same check applies to sanctions-derived ownership links, which exist only for listed vessels.
 
+## Phase 4: behavioural (done)
+| Criterion | Status |
+|---|---|
+| GFW coverage check written up | ✅ below |
+| events populated for the universe | ✅ `events.parquet`: 17,159 GFW vessel ids (9,955 universe tankers), 2022-01 → 2026-10. 623k loitering, 2.6M port visits (99% confidence 4), 5.5k gaps, 2.6k GFW encounters, **34,854 derived co-loitering pairs** (4,191 tankers), DMA transits/anchorage stays. `ais_presence.parquet`: 510k imo-months of AIS hours (9,916 tankers). |
+| DMA strait-transit sample ≥ 12 months | ✅ **20 months**: every 3rd day 2025-02-27 → 2026-10-29 (204 days, 126 GB of cached zips), filtered to universe MMSIs/IMOs at 10-minute resolution (`data/processed/dma_daily/`). **9,651 Danish strait transits** (1,627 tankers) and 4,290 anchorage stays (744 tankers); `dma_quality.parquet` 33k tanker-days. |
+
+### GFW coverage check (tankers)
+Probed on 20 designated tankers, then confirmed on the full download:
+
+| GFW dataset | Tanker coverage | Used for |
+|---|---|---|
+| `public-global-encounters-events` | **Effectively none** (13 tankers in total). GFW only pairs fishing / carrier / support / bunker vessels, so tanker–tanker STS is invisible. | Replaced by **co-loitering**: two universe tankers loitering within 1.5 km, overlapping ≥ 2 h, ≥ 5 km from port. 68% fall in an STS polygon (Riau EOPL, Fujairah OPL). Partners outside the universe (younger tankers) are missed. |
+| `public-global-gaps-events` | **Sparse**: 5.5k events on 2,008 tankers in 5 years. The AIS-disabling model targets fishing vessels. | Kept, but no signal (AUC ≈ 0.50). The dark-period proxy is **monthly 4Wings AIS hours** instead (months < 72 h after first seen = dark). |
+| `public-global-loitering-events` | ✅ 8,497 tankers | loitering counts/hours, in-STS-zone loitering, co-loitering |
+| `public-global-port-visits-events` | ✅ 9,917 tankers | port visits by anchorage country (RUS / IRN / VEN) |
+
+**Dataset versions.** Events are `v5.0` (all fetched on 2026-10-31). Presence and identity are pinned to **`v4.0`**: GFW moved `:latest` to v5.0 between 18 and 31 Oct, and v5 renames vessel type OTHER to OTHER_NON_FISHING, so the old filter silently returned cargo ships only (~220 universe tankers instead of ~9,300). Those 16 responses were deleted. The v4 identity vessel ids still resolve in the v5 events.
+
+**PIT.** An event counts at t only if `observed_at = end_ts + 4 d ≤ t` (DMA: + 1 d) and it started in the window. A presence month counts only once published (month end + 4 d), so on the 1st of the month the latest usable month is t − 2 months. GFW re-runs its pipeline over history, so past events reflect today's algorithm: `pit_risk=medium`. Tests: `tests/test_events.py`.
+
+**First look at behavioural signals** (univariate AUC per feature, 365-day window, unlisted tankers 12+ years at 8 quarterly snapshots 2024-01 → 2025-10; 70k vessel-snapshots, 1,614 positive; not model results):
+
+| Feature (365 d) | All | Russia programs | Iran programs |
+|---|---|---|---|
+| Russian port visits | 0.76 | **0.90** | 0.51 |
+| Loitering hours | 0.73 | 0.66 | **0.83** |
+| Loitering in an STS zone | 0.66 | 0.58 | **0.80** |
+| Co-loitering encounters | 0.65 | 0.58 | **0.76** |
+| Share of encounter partners already designated | 0.65 | 0.59 | **0.75** |
+| Fewer port visits overall (inverted) | 0.66 | 0.64 | 0.67 |
+| Fewer AIS hours (inverted) | 0.56 | 0.59 | 0.51 |
+| GFW AIS gaps | 0.51 | 0.51 | 0.51 |
+| Iran / Venezuela port visits | ≈ 0.50 | | |
+| DMA (snapshots 2025-07 → 2026-04): Danish strait transits | 0.55 | **0.61** (≥ 5,000 GT: 0.64) | 0.50 |
+| DMA: laden outbound (northbound) transits | 0.54 | 0.59 (≥ 5,000 GT: 0.61) | 0.50 |
+| DMA: several names on one MMSI in a day | 115 tanker-snapshots, 5.2% vs 1.4% designated | | |
+
+The two programs look different: Russia-program vessels show up in Russian ports, while Iran-program vessels almost never show an Iranian port call (AIS off or spoofed at Kharg) but loiter and meet other tankers at Riau and Fujairah. The model should get the program-mix context through these features, not a program flag (which is label-derived).
+
+**Caveats.**
+- Co-loitering relies on GFW's loitering centroid. A side-by-side STS gives two centroids within ~1 km, but two tankers anchored in the same OPL queue also qualify. It is a proxy, not proof of a transfer.
+- Port visits are by anchorage *country*: Crimean anchorages are coded by GFW, not by us, and terminal-level ports (`ports_of_interest.csv`) are not yet used.
+- `behav_dma_days_*` (sampled days in the window) has AUC 0.41 only because it grows with calendar time: it is a clock, so **exclude it from the model**; keep it only to mask DMA features as missing.
+- DMA covers only the Danish straits and only from 2025-02-27, so DMA features are missing for every 2023–24 snapshot (`behav_dma_days_*` = 0 means "not observed", not "no transits").
+
 ## Blockers
 1. ~~GFW API token~~ resolved (in `.env`; used for Phase 2).
-2. **OpenSanctions archive quote (owner action, non-blocking).** Reply drafted in `docs/opensanctions_quote_reply.md`. Nothing waits on it.
-3. **Phase 4 AIS for 2023–24 (decision needed at the next gate).** DMA's archive starts 2025-02-27. Options: GFW events API only, or add NOAA 2024 (US waters only). To be posed with tradeoffs when Phase 4 starts.
+2. **OpenSanctions archive quote (owner action, non-blocking).** Reply drafted in `docs/private/opensanctions_quote_reply.md` (local only, not in the repo). Nothing waits on it.
+3. **Phase 4 AIS for 2023–24 (owner decision).** DMA's archive starts 2025-02-27. Options: (a) GFW events + presence only for 2023–24, with DMA as a 2025+ add-on (recommended); (b) add NOAA 2024 (US waters only; few shadow-fleet tankers call there).
 
 ## Owner decisions (2026-10-18)
 - **robots.txt:** keep the documented exemption for `data.opensanctions.org/datasets/` only (`cache.ROBOTS_EXEMPT`, citation inline). Everything else obeys robots.txt.
 - **OpenSanctions history:** request drafted (above).
 - **Evaluation window:** expanding window with the spec's rule (train on `as_of ≤ T_k − 180d`, test on `T_k`). The 2024 folds are reported as a "cold start" (only ~73 tanker positives in labels through 2024-05). Headline pooled metrics use folds from ~2025-01, when training holds ~300 positives.
 
-- **OpenSanctions archive (2026-10-30):** support says historical exports need a commercial data-delivery token. Owner chose to ask for a low-volume quote (`docs/opensanctions_quote_reply.md`) without waiting on it. Phase 3 uses GFW identity history, the OpenSanctions statements export (first_seen for current values, from July 2021) and UA page dates. If a licence is bought, LICENSES.md must record it (it changes the "non-commercial only" framing for that source).
+- **OpenSanctions archive (2026-10-30):** support says historical exports need a commercial data-delivery token. Owner chose to ask for a low-volume quote (`docs/private/opensanctions_quote_reply.md` (local only, not in the repo)) without waiting on it. Phase 3 uses GFW identity history, the OpenSanctions statements export (first_seen for current values, from July 2021) and UA page dates. If a licence is bought, LICENSES.md must record it (it changes the "non-commercial only" framing for that source).
 - **Universe scope (2026-10-30):** keep all 10,033 tankers with GT as a feature; report headline metrics overall **and** for ≥ 5,000 GT.
 - **Build year (2026-10-30):** accept the IMO-number estimate with the `build_year_source` flag; report a sensitivity check on exact-build-year hulls plus a ±2-year eligibility band test.
 
@@ -117,4 +161,5 @@ Validation: OFAC-changes dates match press-release dates exactly for 95% of vess
 | flag_ (Paris MoU, false-flag, ITF, IMO) | False-flag reports may follow designations of ships under that flag (regulators react to the shadow fleet). It is a real public signal at the report date, not a label echo. | Paris list from valid_from; false-flag from first public report; ITF current-list-only (`pit_risk=medium`). Tested: neither switches on before its date. |
 | registry consistency | Registry may update a flag after a designation-driven re-flag | Registry dates are tied to MMSI windows (`pit_risk=medium`); rows visible only if valid_from ≤ t. |
 | GISIS lookups | Yes: current status, looked up after the fact | **Never used as a feature**; validation of the flag proxy only. |
-| behav_, graph_ | not built yet | Phases 4–5 |
+| behav_ (GFW events, presence, DMA) | Partly: vessels may change routing or go dark once a designation looks likely, which is a real leading signal. Partner-designated share uses only partners listed ≤ t. | `observed_at = end_ts + lag ≤ t`; presence months only after publication; GFW history is re-derived by today's pipeline (`pit_risk=medium`). Run the 30-day-before ablation in Phase 6. |
+| graph_ | not built yet | Phase 5 |
