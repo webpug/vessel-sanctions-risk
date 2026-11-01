@@ -1,0 +1,180 @@
+name,joined_year,member_type,flag_iso3
+Albania,1993,member,ALB
+Libya,1970,member,LBY
+Algeria,1963,member,DZA
+Lithuania,1995,member,LTU
+Angola,1977,member,AGO
+Luxembourg,1991,member,LUX
+Antigua and Barbuda,1986,member,ATG
+Madagascar,1961,member,MDG
+Argentina,1953,member,ARG
+Malawi,1989,member,MWI
+Armenia,2018,member,ARM
+Malaysia,1971,member,MYS
+Australia,1952,member,AUS
+Maldives,1967,member,MDV
+Austria,1975,member,AUT
+Malta,1966,member,MLT
+Azerbaijan,1995,member,AZE
+Marshall Islands,1998,member,MHL
+Bahamas,1976,member,BHS
+Mauritania,1961,member,MRT
+Bahrain,1976,member,BHR
+Mauritius,1978,member,MUS
+Bangladesh,1976,member,BGD
+Mexico,1954,member,MEX
+Barbados,1970,member,BRB
+Monaco,1989,member,MCO
+Belarus,2016,member,BLR
+Mongolia,1996,member,MNG
+Belgium,1951,member,BEL
+Montenegro,2006,member,MNE
+Belize,1990,member,BLZ
+Morocco,1962,member,MAR
+Benin,1980,member,BEN
+Mozambique,1979,member,MOZ
+Bolivia (Plurinational State of),1987,member,BOL
+Myanmar,1951,member,MMR
+Bosnia and Herzegovina,1993,member,BIH
+Namibia,1994,member,NAM
+Botswana,2021,member,BWA
+Naoero,2018,member,NRU
+Brazil,1963,member,BRA
+Nepal,1979,member,NPL
+Brunei Darussalam,1984,member,BRN
+Netherlands (Kingdom of the),1949,member,NLD
+Bulgaria,1960,member,BGR
+New Zealand,1960,member,NZL
+Cabo Verde,1976,member,CPV
+Nicaragua,1982,member,NIC
+Cambodia,1961,member,KHM
+Nigeria,1962,member,NGA
+Cameroon,1961,member,CMR
+North Macedonia,1993,member,MKD
+Canada,1948,member,CAN
+Norway,1958,member,NOR
+Chile,1972,member,CHL
+Oman,1974,member,OMN
+China,1973,member,CHN
+Pakistan,1958,member,PAK
+Colombia,1974,member,COL
+Palau,2011,member,PLW
+Comoros,2001,member,COM
+Panama,1958,member,PAN
+Congo,1975,member,COG
+Papua New Guinea,1976,member,PNG
+Cook Islands,2008,member,COK
+Paraguay,1993,member,PRY
+Costa Rica,1981,member,CRI
+Peru,1968,member,PER
+Côte d'Ivoire,1960,member,CIV
+Philippines,1964,member,PHL
+Croatia,1992,member,HRV
+Poland,1960,member,POL
+Cuba,1966,member,CUB
+Portugal,1976,member,PRT
+Cyprus,1973,member,CYP
+Qatar,1977,member,QAT
+Czechia,1993,member,CZE
+Republic of Korea,1962,member,KOR
+Democratic People's Republic of Korea,1986,member,PRK
+Republic of Moldova,2001,member,MDA
+Democratic Republic of the Congo,1973,member,COD
+Romania,1965,member,ROU
+Denmark,1959,member,DNK
+Russian Federation,1958,member,RUS
+Djibouti,1979,member,DJI
+Saint Kitts and Nevis,2001,member,KNA
+Dominica,1979,member,DMA
+Saint Lucia,1980,member,LCA
+Dominican Republic,1953,member,DOM
+Saint Vincent and the Grenadines,1981,member,VCT
+Ecuador,1956,member,ECU
+Samoa,1996,member,WSM
+Egypt,1958,member,EGY
+San Marino,2002,member,SMR
+El Salvador,1981,member,SLV
+Sao Tome and Principe,1990,member,STP
+Equatorial Guinea,1972,member,GNQ
+Saudi Arabia,1969,member,SAU
+Eritrea,1993,member,ERI
+Senegal,1960,member,SEN
+Estonia,1992,member,EST
+Serbia,2000,member,SRB
+Ethiopia,1975,member,ETH
+Seychelles,1978,member,SYC
+Fiji,1983,member,FJI
+Sierra Leone,1973,member,SLE
+Finland,1959,member,FIN
+Singapore,1966,member,SGP
+France,1952,member,FRA
+Slovakia,1993,member,SVK
+Gabon,1976,member,GAB
+Slovenia,1993,member,SVN
+Gambia,1979,member,GMB
+Solomon Islands,1988,member,SLB
+Georgia,1993,member,GEO
+Somalia,1978,member,SOM
+Germany,1959,member,DEU
+South Africa,1995,member,ZAF
+Ghana,1959,member,GHA
+Spain,1962,member,ESP
+Greece,1958,member,GRC
+Sri Lanka,1972,member,LKA
+Grenada,1998,member,GRD
+Sudan,1974,member,SDN
+Guatemala,1983,member,GTM
+Suriname,1976,member,SUR
+Guinea,1975,member,GIN
+Sweden,1959,member,SWE
+Guinea-Bissau,1977,member,GNB
+Switzerland,1955,member,CHE
+Guyana,1980,member,GUY
+Syrian Arab Republic,1963,member,SYR
+Haiti,1953,member,HTI
+Thailand,1973,member,THA
+Honduras,1954,member,HND
+Timor-Leste,2005,member,TLS
+Hungary,1970,member,HUN
+Togo,1983,member,TGO
+Iceland,1960,member,ISL
+Tonga,2000,member,TON
+India,1959,member,IND
+Trinidad and Tobago,1965,member,TTO
+Indonesia,1961,member,IDN
+Tunisia,1963,member,TUN
+Iran (Islamic Republic of),1958,member,IRN
+Türkiye,1958,member,TUR
+Iraq,1973,member,IRQ
+Turkmenistan,1993,member,TKM
+Ireland,1951,member,IRL
+Tuvalu,2004,member,TUV
+Israel,1952,member,ISR
+Uganda,2009,member,UGA
+Italy,1957,member,ITA
+Ukraine,1994,member,UKR
+Jamaica,1976,member,JAM
+United Arab Emirates,1980,member,ARE
+Japan,1958,member,JPN
+United Kingdom of Great Britain and Northern Ireland,1949,member,GBR
+Jordan,1973,member,JOR
+United Republic of Tanzania,1974,member,TZA
+Kazakhstan,1994,member,KAZ
+United States of America,1950,member,USA
+Kenya,1973,member,KEN
+Uruguay,1968,member,URY
+Kiribati,2003,member,KIR
+Vanuatu,1986,member,VUT
+Kuwait,1960,member,KWT
+Venezuela (Bolivarian Republic of),1975,member,VEN
+Kyrgyzstan,2024,member,KGZ
+Viet Nam,1984,member,VNM
+Latvia,1993,member,LVA
+Yemen,1979,member,YEM
+Lebanon,1966,member,LBN
+Zambia,2014,member,ZMB
+Liberia,1959,member,LBR
+Zimbabwe,2005,member,ZWE
+Faroes,2002,associate,FRO
+"Hong Kong, China",1967,associate,HKG
+"Macao, China",1990,associate,MAC

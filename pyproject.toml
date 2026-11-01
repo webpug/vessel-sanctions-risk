@@ -1,0 +1,43 @@
+[project]
+name = "vrisk"
+version = "0.1.0"
+description = "Pre-designation vessel sanctions risk model (research demo, non-commercial)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "pandas==2.2.3",
+    "pyarrow==18.1.0",
+    "duckdb==1.1.3",
+    "lightgbm==4.5.0",
+    "scikit-learn==1.6.0",
+    "shap==0.46.0",
+    "networkx==3.4.2",
+    "shapely==2.0.6",
+    "geopandas==1.0.1",
+    "h3==4.1.2",
+    "requests==2.32.3",
+    "pydantic==2.10.3",
+    "typer==0.15.1",
+    "streamlit==1.41.1",
+    "matplotlib==3.9.3",
+    "pdfplumber==0.11.4",
+    "pypdf==5.1.0",
+    "python-dotenv==1.0.1",
+    "pycountry==24.6.1",
+]
+
+[dependency-groups]
+dev = ["pytest==8.3.4", "jupyter==1.1.1"]
+
+[project.scripts]
+vrisk = "vrisk.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vrisk"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

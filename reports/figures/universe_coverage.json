@@ -1,0 +1,26 @@
+{
+  "universe_tankers": 10033,
+  "by_type": {
+    "tanker_unspecified": 8125,
+    "crude": 764,
+    "chem_product": 638,
+    "product": 506
+  },
+  "by_build_year_source": {
+    "imo_estimate": 8258,
+    "opensanctions_or_psc": 1741,
+    "gfw_registry": 34
+  },
+  "by_universe_source": {
+    "gfw_presence+gfw_registry": 8103,
+    "gfw_presence+gfw_registry+opensanctions_psc": 1744,
+    "gfw_registry+opensanctions_psc": 101,
+    "gfw_presence+opensanctions_psc": 57,
+    "opensanctions_psc": 28
+  },
+  "labeled_tankers": 1115,
+  "labeled_tankers_in_age_scope": 1067,
+  "labeled_in_scope_in_universe": 1067,
+  "labeled_overlap_share": 1.0,
+  "missing_labeled_imos": []
+}

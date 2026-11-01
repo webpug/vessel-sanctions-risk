@@ -1,0 +1,2 @@
+{"id": "u1", "schema": "Vessel", "referents": [], "datasets": [], "first_seen": "2024-05-09T21:39:15", "properties": {"imoNumber": ["IMO9253325"], "type": ["Oil Tanker"], "name": ["u1"]}}
+{"id": "us1", "schema": "Sanction", "referents": [], "first_seen": "2023-04-20T10:00:00", "properties": {"entity": ["u1"], "programId": ["GB-RUS"], "startDate": ["2024-12-17"]}}

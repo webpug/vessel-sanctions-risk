@@ -1,0 +1,185 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "choke_id": "DK_GREAT_BELT",
+    "name": "Great Belt (Storebaelt)",
+    "citation": "Route T (deep-water route) used by laden Baltic tankers; Danish Maritime Authority",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       10.8,
+       55.15
+      ],
+      [
+       11.25,
+       55.15
+      ],
+      [
+       11.25,
+       55.75
+      ],
+      [
+       10.8,
+       55.75
+      ],
+      [
+       10.8,
+       55.15
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "choke_id": "DK_ORESUND",
+    "name": "Oresund",
+    "citation": "Shallow-draught Baltic exit; Danish Maritime Authority",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       12.4,
+       55.45
+      ],
+      [
+       12.85,
+       55.45
+      ],
+      [
+       12.85,
+       56.15
+      ],
+      [
+       12.4,
+       56.15
+      ],
+      [
+       12.4,
+       55.45
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "choke_id": "DK_SKAGEN",
+    "name": "Skagen / Skaw",
+    "citation": "Northern exit of Kattegat; anchorage used for bunkering/STS; Danish Maritime Authority",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       10.3,
+       57.55
+      ],
+      [
+       11.1,
+       57.55
+      ],
+      [
+       11.1,
+       57.95
+      ],
+      [
+       10.3,
+       57.95
+      ],
+      [
+       10.3,
+       57.55
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "choke_id": "TR_BOSPHORUS",
+    "name": "Bosphorus",
+    "citation": "Turkish Straits (reference only; Montreux regime)",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       28.95,
+       40.98
+      ],
+      [
+       29.15,
+       40.98
+      ],
+      [
+       29.15,
+       41.25
+      ],
+      [
+       28.95,
+       41.25
+      ],
+      [
+       28.95,
+       40.98
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "choke_id": "MALACCA",
+    "name": "Strait of Malacca / Singapore Strait",
+    "citation": "Reference chokepoint for Asia-bound cargoes",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       98.0,
+       1.0
+      ],
+      [
+       104.4,
+       1.0
+      ],
+      [
+       104.4,
+       6.0
+      ],
+      [
+       98.0,
+       6.0
+      ],
+      [
+       98.0,
+       1.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

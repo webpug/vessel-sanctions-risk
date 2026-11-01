@@ -1,0 +1,3 @@
+{"id": "ofac-pr-a", "schema": "Vessel", "referents": [], "first_seen": "2023-04-20T10:27:20", "properties": {"name": ["v1"]}}
+{"id": "art1", "schema": "Article", "referents": [], "first_seen": "2023-04-20T10:27:20", "properties": {"publishedAt": ["2023-02-09"], "title": ["Treasury targets Iranian oil network"]}}
+{"id": "doc1", "schema": "Documentation", "referents": [], "first_seen": "2023-04-20T10:27:20", "properties": {"entity": ["ofac-pr-a"], "document": ["art1"], "date": ["2023-02-09"]}}

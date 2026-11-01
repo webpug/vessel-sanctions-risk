@@ -1,0 +1,13 @@
+{"id": "v1", "schema": "Vessel", "referents": ["ofac-pr-a"], "datasets": [], "first_seen": "2023-04-20T10:27:20", "properties": {"imoNumber": ["IMO9253325"], "type": ["Crude Oil Tanker"], "name": ["v1"]}}
+{"id": "v2", "schema": "Vessel", "referents": [], "datasets": [], "first_seen": "2024-06-12T16:00:00", "properties": {"imoNumber": ["IMO9546722"], "type": ["Oil Products Tanker"], "name": ["v2"]}}
+{"id": "v3", "schema": "Vessel", "referents": [], "datasets": [], "first_seen": "2023-04-20T10:27:20", "properties": {"imoNumber": ["IMO9486910"], "type": ["Crude Oil Tanker"], "name": ["v3"]}}
+{"id": "v4", "schema": "Vessel", "referents": [], "datasets": [], "first_seen": "2023-04-20T10:27:20", "properties": {"imoNumber": ["IMO9486911"], "type": ["Crude Oil Tanker"], "name": ["v4"]}}
+{"id": "v5", "schema": "Vessel", "referents": [], "datasets": [], "first_seen": "2023-04-20T10:27:20", "properties": {"imoNumber": [], "type": ["Tug"], "name": ["v5"]}}
+{"id": "pad0", "schema": "Vessel", "referents": [], "datasets": [], "first_seen": "2023-04-20T10:27:20", "properties": {"imoNumber": [], "type": ["General Cargo"], "name": ["pad0"]}}
+{"id": "pad1", "schema": "Vessel", "referents": [], "datasets": [], "first_seen": "2023-04-20T10:27:20", "properties": {"imoNumber": [], "type": ["General Cargo"], "name": ["pad1"]}}
+{"id": "pad2", "schema": "Vessel", "referents": [], "datasets": [], "first_seen": "2023-04-20T10:27:20", "properties": {"imoNumber": [], "type": ["General Cargo"], "name": ["pad2"]}}
+{"id": "s1", "schema": "Sanction", "referents": [], "first_seen": "2023-04-20T10:00:00", "properties": {"entity": ["v1"], "programId": ["US-IRAN"]}}
+{"id": "s2", "schema": "Sanction", "referents": [], "first_seen": "2023-04-20T10:00:00", "properties": {"entity": ["v2"], "programId": ["US-RUSHAR"]}}
+{"id": "s3", "schema": "Sanction", "referents": [], "first_seen": "2023-04-20T10:00:00", "properties": {"entity": ["v3"], "programId": ["US-VEN"]}}
+{"id": "s4", "schema": "Sanction", "referents": [], "first_seen": "2023-04-20T10:00:00", "properties": {"entity": ["v4"], "programId": ["US-IRAN"]}}
+{"id": "s5", "schema": "Sanction", "referents": [], "first_seen": "2023-04-20T10:00:00", "properties": {"entity": ["v5"], "programId": ["US-TERR"]}}

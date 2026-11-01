@@ -1,0 +1,344 @@
+list_year,valid_from,valid_to,rank,flag_name,flag_iso3,category,inspections,detentions,source
+2021,2022-07-01,2023-06-30,1,Denmark,DNK,white,1143.0,6.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,2,Netherlands,NLD,white,2597.0,33.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,3,Norway,NOR,white,1539.0,18.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,4,Bahamas,BHS,white,1656.0,24.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,5,Japan,JPN,white,148.0,0.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,6,Greece,GRC,white,644.0,8.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,7,Bermuda (UK),BMU,white,146.0,0.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,8,Turkey,TUR,white,621.0,8.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,9,Singapore,SGP,white,1707.0,30.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,10,Italy,ITA,white,850.0,13.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,11,Belgium,BEL,white,202.0,1.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,12,Cayman Islands (UK),CYM,white,353.0,4.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,13,Cyprus,CYP,white,1995.0,42.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,14,Hong Kong (China),HKG,white,1617.0,34.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,15,Marshall Islands,MHL,white,4312.0,104.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,16,Liberia,LBR,white,4103.0,105.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,17,Malta,MLT,white,3882.0,100.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,18,Antigua and Barbuda,ATG,white,1861.0,45.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,19,United Kingdom,GBR,white,730.0,15.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,20,Sweden,SWE,white,287.0,4.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,21,Finland,FIN,white,365.0,6.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,22,Portugal,PRT,white,1254.0,32.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,23,Russian Federation,RUS,white,1072.0,28.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,24,Lithuania,LTU,white,95.0,0.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,25,Isle of Man (UK),IMN,white,424.0,9.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,26,Barbados,BRB,white,449.0,10.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,27,United States,USA,white,169.0,2.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,28,Faroe Islands,FRO,white,240.0,4.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,29,Gibraltar (UK),GIB,white,518.0,13.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,30,France,FRA,white,247.0,5.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,31,Luxembourg,LUX,white,209.0,4.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,32,Germany,DEU,white,565.0,17.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,33,Croatia,HRV,white,75.0,0.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,34,Ireland,IRL,white,141.0,2.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,35,China,CHN,white,159.0,4.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,36,Panama,PAN,white,5487.0,306.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,37,Latvia,LVA,white,106.0,2.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,38,Saudi Arabia,SAU,white,54.0,0.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,39,Spain,ESP,white,146.0,4.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,40,Estonia,EST,white,79.0,1.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,41,Morocco,MAR,grey,48.0,0.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,42,Thailand,THA,grey,33.0,0.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,43,Curacao,CUW,grey,40.0,1.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,44,"Korea, Republic of",KOR,grey,75.0,3.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,45,Azerbaijan,AZE,grey,56.0,2.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,46,India,IND,grey,36.0,1.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,47,"Iran, Islamic Republic of",IRN,grey,68.0,3.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,48,Palau,PLW,grey,162.0,9.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,49,Saint Vincent and the Grenadines,VCT,grey,331.0,20.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,50,Philippines,PHL,grey,131.0,8.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,51,Lebanon,LBN,grey,53.0,3.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,52,Saint Kitts and Nevis,KNA,grey,112.0,7.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,53,Poland,POL,grey,50.0,3.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,54,Mongolia,MNG,grey,33.0,3.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,55,Cook Islands,COK,grey,201.0,17.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,56,Vanuatu,VUT,grey,253.0,22.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,57,Sierra Leone,SLE,grey,250.0,22.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,58,Ukraine,UKR,grey,74.0,8.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,59,Belize,BLZ,grey,241.0,22.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,60,Switzerland,CHE,grey,44.0,6.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,61,"Tanzania, United Republic of",TZA,grey,189.0,19.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,62,Egypt,EGY,black,46.0,7.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,63,Algeria,DZA,black,69.0,10.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,64,Comoros,COM,black,315.0,39.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,65,Albania,ALB,black,60.0,11.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,66,"Moldova, Republic of",MDA,black,328.0,48.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,67,Togo,TGO,black,361.0,53.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2021,2022-07-01,2023-06-30,68,Cameroon,CMR,black,69.0,15.0,https://maritimecyprus.com/wp-content/uploads/2022/06/Paris-MOU-2021-Performance-Lists.pdf
+2022,2023-07-01,2024-06-30,1,Denmark,DNK,white,1121.0,9.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,2,Italy,ITA,white,802.0,7.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,3,Greece,GRC,white,617.0,5.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,4,Netherlands,NLD,white,2536.0,39.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,5,Norway,NOR,white,1572.0,23.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,6,Singapore,SGP,white,1601.0,27.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,7,Finland,FIN,white,338.0,4.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,8,Cyprus,CYP,white,2023.0,43.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,9,Belgium,BEL,white,179.0,1.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,10,United Kingdom,GBR,white,659.0,12.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,11,Bahamas,BHS,white,1646.0,37.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,12,Turkey,TUR,white,580.0,11.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,13,Sweden,SWE,white,287.0,4.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,14,Hong Kong (China),HKG,white,1583.0,40.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,15,Japan,JPN,white,153.0,1.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,16,Cayman Islands (UK),CYM,white,320.0,5.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,17,France,FRA,white,227.0,3.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,18,Marshall Islands,MHL,white,4703.0,145.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,19,Gibraltar (UK),GIB,white,409.0,8.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,20,Malta,MLT,white,3710.0,114.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,21,Luxembourg,LUX,white,222.0,3.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,22,Lithuania,LTU,white,93.0,0.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,23,Bermuda (UK),BMU,white,135.0,1.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,24,Ireland,IRL,white,132.0,1.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,25,Liberia,LBR,white,4569.0,156.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,26,Portugal,PRT,white,1473.0,45.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,27,United States,USA,white,128.0,1.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,28,China,CHN,white,200.0,3.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,29,Russian Federation,RUS,white,832.0,24.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,30,Faroe Islands,FRO,white,219.0,4.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,31,Antigua and Barbuda,ATG,white,1712.0,61.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,32,Barbados,BRB,white,538.0,16.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,33,Isle of Man (UK),IMN,white,340.0,9.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,34,Germany,DEU,white,522.0,16.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,35,Estonia,EST,white,74.0,0.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,36,Spain,ESP,white,142.0,4.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,37,Latvia,LVA,white,120.0,3.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,38,Poland,POL,white,36.0,0.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,39,Thailand,THA,white,33.0,0.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,40,Croatia,HRV,grey,64.0,1.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,41,Saudi Arabia,SAU,grey,61.0,1.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,42,"Korea, Republic of",KOR,grey,89.0,3.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,43,Morocco,MAR,grey,46.0,1.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,44,Saint Vincent and the Grenadines,VCT,grey,266.0,14.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,45,India,IND,grey,41.0,1.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,46,Panama,PAN,grey,5472.0,366.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,47,"Iran, Islamic Republic of",IRN,grey,47.0,2.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,48,Lebanon,LBN,grey,40.0,2.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,49,Switzerland,CHE,grey,35.0,2.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,50,Philippines,PHL,grey,126.0,9.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,51,Belize,BLZ,grey,195.0,16.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,52,Egypt,EGY,grey,40.0,4.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,53,Cook Islands,COK,grey,122.0,11.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,54,Palau,PLW,grey,216.0,19.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,55,Azerbaijan,AZE,grey,41.0,5.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,56,Saint Kitts and Nevis,KNA,grey,140.0,14.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,57,Ukraine,UKR,grey,57.0,7.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,58,"Tanzania, United Republic of",TZA,black,125.0,14.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,59,Comoros,COM,black,282.0,28.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,60,Sierra Leone,SLE,black,186.0,20.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,61,Vanuatu,VUT,black,290.0,30.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,62,Albania,ALB,black,55.0,8.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,63,Togo,TGO,black,325.0,44.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,64,Algeria,DZA,black,68.0,13.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,65,"Moldova, Republic of",MDA,black,229.0,38.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2022,2023-07-01,2024-06-30,66,Cameroon,CMR,black,93.0,22.0,https://www.deutsche-flagge.de/de/redaktion/dokumente/dokumente-sonstige/jahresberichte-des-paris-mou/paris-mou-annual-report-2022.pdf
+2023,2024-07-01,2025-06-30,1,Denmark,DNK,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,2,Netherlands,NLD,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,3,Norway,NOR,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,4,Singapore,SGP,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,5,Italy,ITA,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,6,Finland,FIN,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,7,Japan,JPN,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,8,United Kingdom,GBR,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,9,Ireland,IRL,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,10,Bahamas,BHS,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,11,France,FRA,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,12,Cyprus,CYP,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,13,Greece,GRC,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,14,Hong Kong (China),HKG,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,15,Sweden,SWE,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,16,China,CHN,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,17,Cayman Islands,CYM,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,18,Bermuda,BMU,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,19,Luxembourg,LUX,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,20,Malta,MLT,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,21,Germany,DEU,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,22,Portugal,PRT,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,23,Marshall Islands,MHL,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,24,Belgium,BEL,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,25,United States,USA,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,26,Gibraltar,GIB,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,27,Türkiye,TUR,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,28,Estonia,EST,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,29,Faroe Islands,FRO,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,30,Liberia,LBR,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,31,Barbados,BRB,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,32,Isle of Man,IMN,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,33,Spain,ESP,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,34,Lithuania,LTU,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,35,Antigua and Barbuda,ATG,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,36,Russian Federation,RUS,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,37,Croatia,HRV,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,38,Saudi Arabia,SAU,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,39,Thailand,THA,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,40,Poland,POL,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,41,Canada,CAN,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,42,Jersey,JEY,white,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,43,Latvia,LVA,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,44,"Korea, Republic of",KOR,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,45,Morocco,MAR,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,46,"Iran, Islamic Republic of",IRN,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,47,Saint Vincent and the Grenadines,VCT,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,48,India,IND,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,49,Lebanon,LBN,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,50,Egypt,EGY,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,51,Switzerland,CHE,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,52,Philippines,PHL,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,53,Bangladesh,BGD,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,54,Cook Islands,COK,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,55,Panama,PAN,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,56,Albania,ALB,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,57,Tunisia,TUN,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,58,Sierra Leone,SLE,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,59,Saint Kitts and Nevis,KNA,grey,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,60,Belize,BLZ,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,61,Palau,PLW,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,62,Ukraine,UKR,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,63,Algeria,DZA,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,64,Togo,TGO,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,65,Azerbaijan,AZE,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,66,Vanuatu,VUT,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,67,Comoros,COM,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,68,Viet Nam,VNM,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,69,"Moldova, Republic of",MDA,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,70,"Tanzania, United Republic of",TZA,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2023,2024-07-01,2025-06-30,71,Cameroon,CMR,black,,,"https://parismou.org/system/files/2024-06/Press%20Release%20%20-%20Paris%20MoU%20Performance%20Lists%20-%2017%20June%202024.pdf (annex is an image; transcribed by hand, rank order)"
+2024,2025-07-01,2026-06-30,1,France,FRA,white,297.0,1.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,2,Denmark,DNK,white,1246.0,14.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,3,Norway,NOR,white,1824.0,23.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,4,Netherlands,NLD,white,2690.0,46.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,5,Singapore,SGP,white,1745.0,28.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,6,Cayman Islands (UK),CYM,white,318.0,3.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,7,Finland,FIN,white,364.0,4.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,8,Italy,ITA,white,846.0,14.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,9,Luxembourg,LUX,white,235.0,2.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,10,Japan,JPN,white,232.0,2.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,11,Hong Kong (China),HKG,white,1596.0,34.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,12,Sweden,SWE,white,317.0,4.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,13,Germany,DEU,white,486.0,8.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,14,China,CHN,white,265.0,3.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,15,Greece,GRC,white,599.0,12.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,16,Bahamas,BHS,white,1758.0,45.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,17,Portugal,PRT,white,2050.0,54.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,18,United Kingdom,GBR,white,729.0,16.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,19,Cyprus,CYP,white,2226.0,63.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,20,Malta,MLT,white,3747.0,113.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,21,Marshall Islands,MHL,white,5470.0,181.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,22,United States,USA,white,135.0,1.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,23,Ireland,IRL,white,91.0,0.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,24,Bermuda (UK),BMU,white,154.0,2.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,25,Isle of Man (UK),IMN,white,354.0,9.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,26,Spain,ESP,white,112.0,1.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,27,Barbados,BRB,white,863.0,29.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,28,Liberia,LBR,white,6035.0,257.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,29,Gibraltar (UK),GIB,white,293.0,8.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,30,Faroe Islands,FRO,white,225.0,6.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,31,Belgium,BEL,white,168.0,4.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,32,Türkiye,TUR,white,607.0,25.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,33,Estonia,EST,white,84.0,1.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,34,Lithuania,LTU,white,100.0,2.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,35,Antigua and Barbuda,ATG,white,1708.0,95.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,36,Thailand,THA,white,51.0,0.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,37,Poland,POL,white,46.0,0.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,38,Jersey (UK),JEY,white,44.0,0.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,39,Canada,CAN,white,36.0,0.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,40,Egypt,EGY,white,36.0,0.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,41,Saudi Arabia,SAU,grey,72.0,1.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,42,Croatia,HRV,grey,92.0,2.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,43,India,IND,grey,55.0,1.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,44,Latvia,LVA,grey,162.0,7.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,45,"Korea, Republic of",KOR,grey,178.0,8.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,46,Morocco,MAR,grey,48.0,1.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,47,Russian Federation,RUS,grey,265.0,14.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,48,Panama,PAN,grey,5854.0,390.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,49,Lebanon,LBN,grey,38.0,2.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,50,Cook Islands,COK,grey,81.0,5.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,51,Philippines,PHL,grey,105.0,7.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,52,Albania,ALB,grey,58.0,4.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,53,Algeria,DZA,grey,77.0,6.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,54,Saint Vincent and the Grenadines,VCT,grey,246.0,19.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,55,Sierra Leone,SLE,grey,173.0,14.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,56,Tunisia,TUN,grey,30.0,3.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,57,Bangladesh,BGD,grey,43.0,5.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,58,Saint Kitts and Nevis,KNA,black,269.0,29.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,59,Togo,TGO,black,273.0,32.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,60,Palau,PLW,black,489.0,55.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,61,Guinea-Bissau,GNB,black,51.0,9.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,62,Belize,BLZ,black,220.0,32.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,63,Vanuatu,VUT,black,357.0,52.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,64,Ukraine,UKR,black,43.0,9.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,65,Comoros,COM,black,258.0,48.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,66,Viet Nam,VNM,black,43.0,12.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,67,"Moldova, Republic of",MDA,black,32.0,10.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,68,"Tanzania, United Republic of",TZA,black,149.0,41.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2024,2025-07-01,2026-06-30,69,Cameroon,CMR,black,144.0,43.0,https://safety4sea.com/wp-content/uploads/2025/07/ParisMoU-WGB-Flag-performance-list-2024-2025_07.pdf
+2025,2026-07-01,,1,"Cayman Islands, UK",CYM,white,299.0,0.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,2,Sweden,SWE,white,312.0,1.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,3,Norway,NOR,white,1742.0,23.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,4,Denmark,DNK,white,1163.0,15.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,5,Japan,JPN,white,244.0,1.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,6,Singapore,SGP,white,1727.0,27.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,7,France,FRA,white,292.0,2.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,8,Finland,FIN,white,349.0,3.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,9,Netherlands,NLD,white,2610.0,46.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,10,Luxembourg,LUX,white,217.0,1.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,11,Italy,ITA,white,817.0,14.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,12,Hong Kong (China),HKG,white,1416.0,28.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,13,Germany,DEU,white,457.0,8.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,14,Portugal,PRT,white,2268.0,58.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,15,Bahamas,BHS,white,1604.0,40.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,16,Malta,MLT,white,3637.0,101.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,17,"Isle of Man, UK",IMN,white,362.0,6.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,18,"Bermuda, UK",BMU,white,141.0,1.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,19,China,CHN,white,294.0,5.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,20,United States,USA,white,139.0,1.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,21,Marshall Islands,MHL,white,5166.0,167.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,22,Cyprus,CYP,white,2155.0,65.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,23,Spain,ESP,white,88.0,0.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,24,United Kingdom,GBR,white,696.0,19.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,25,Greece,GRC,white,544.0,15.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,26,Saudi Arabia,SAU,white,77.0,0.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,27,Ireland,IRL,white,72.0,0.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,28,"Gibraltar, UK",GIB,white,250.0,6.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,29,Liberia,LBR,white,6319.0,276.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,30,Croatia,HRV,white,97.0,1.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,31,Barbados,BRB,white,957.0,39.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,32,Türkiye,TUR,white,611.0,23.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,33,Estonia,EST,white,87.0,1.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,34,"Jersey, UK",JEY,white,54.0,0.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,35,Antigua and Barbuda,ATG,white,1757.0,95.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,36,Panama,PAN,white,5731.0,338.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,37,Faroe Islands,FRO,white,225.0,8.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,38,Belgium,BEL,white,164.0,5.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,39,Poland,POL,white,43.0,0.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,40,Canada,CAN,white,35.0,0.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,41,"Korea, Republic of",KOR,grey,219.0,9.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,42,Lithuania,LTU,grey,107.0,3.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,43,Latvia,LVA,grey,174.0,8.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,44,India,IND,grey,45.0,1.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,45,Morocco,MAR,grey,43.0,1.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,46,San Marino,SMR,grey,75.0,3.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,47,Algeria,DZA,grey,71.0,3.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,48,Sierra Leone,SLE,grey,172.0,10.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,49,Thailand,THA,grey,44.0,2.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,50,Russian Federation,RUS,grey,83.0,5.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,51,Lebanon,LBN,grey,35.0,2.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,52,Philippines,PHL,grey,92.0,6.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,53,Egypt,EGY,grey,38.0,3.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,54,Saint Vincent and the Grenadines,VCT,grey,245.0,19.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,55,Cook Islands,COK,grey,68.0,6.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,56,Albania,ALB,grey,48.0,5.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,57,Bangladesh,BGD,grey,55.0,6.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,58,Tuvalu,TUV,grey,32.0,4.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,59,Tunisia,TUN,grey,31.0,5.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,60,Saint Kitts and Nevis,KNA,black,372.0,42.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,61,Palau,PLW,black,517.0,60.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,62,Togo,TGO,black,213.0,28.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,63,Guinea-Bissau,GNB,black,83.0,13.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,64,Belize,BLZ,black,259.0,35.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,65,Vanuatu,VUT,black,339.0,48.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,66,Viet Nam,VNM,black,44.0,9.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,67,Comoros,COM,black,254.0,59.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,68,"Tanzania, United Republic of",TZA,black,205.0,59.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/
+2025,2026-07-01,,69,Cameroon,CMR,black,138.0,44.0,https://parismou.org/download/paris-mou-wgb-flag-performance-list-2025/

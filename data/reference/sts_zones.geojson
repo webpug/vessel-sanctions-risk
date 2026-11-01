@@ -1,0 +1,293 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "zone_id": "STS_LACONIAN",
+    "name": "Laconian Gulf (Greece)",
+    "citation": "Widely reported STS hub for Russian crude/product 2022-2023 (e.g. Reuters, Lloyd's List, CREA monthly trackers); Greek naval exercises curtailed use in 2023",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       22.35,
+       36.35
+      ],
+      [
+       23.1,
+       36.35
+      ],
+      [
+       23.1,
+       36.85
+      ],
+      [
+       22.35,
+       36.85
+      ],
+      [
+       22.35,
+       36.35
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zone_id": "STS_CEUTA_GIB",
+    "name": "Off Ceuta / Strait of Gibraltar / Alboran",
+    "citation": "Reported STS area for Russian products 2022-2023 (Spanish authorities restricted Ceuta STS in 2023); Lloyd's List / Reuters",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -5.6,
+       35.75
+      ],
+      [
+       -4.9,
+       35.75
+      ],
+      [
+       -4.9,
+       36.2
+      ],
+      [
+       -5.6,
+       36.2
+      ],
+      [
+       -5.6,
+       35.75
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zone_id": "STS_FUJAIRAH_OPL",
+    "name": "Gulf of Oman / Fujairah & Khor Fakkan OPL",
+    "citation": "Long-standing STS/bunkering hub; Iranian and Russian cargo transfers reported (UANI, TankerTrackers, Reuters)",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       56.3,
+       24.8
+      ],
+      [
+       57.2,
+       24.8
+      ],
+      [
+       57.2,
+       25.7
+      ],
+      [
+       56.3,
+       25.7
+      ],
+      [
+       56.3,
+       24.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zone_id": "STS_EOPL_RIAU",
+    "name": "Eastern OPL off Johor / Riau (Malaysia-Indonesia)",
+    "citation": "Main transfer zone for Iranian/Venezuelan crude bound for China (Reuters, Bloomberg, Vortexa commentary)",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       104.1,
+       1.15
+      ],
+      [
+       105.2,
+       1.15
+      ],
+      [
+       105.2,
+       2.1
+      ],
+      [
+       104.1,
+       2.1
+      ],
+      [
+       104.1,
+       1.15
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zone_id": "STS_PORT_SAID",
+    "name": "Off Port Said (Eastern Mediterranean)",
+    "citation": "Reported STS area for Russian products/LPG (Lloyd's List, Kpler commentary)",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       31.9,
+       31.25
+      ],
+      [
+       32.7,
+       31.25
+      ],
+      [
+       32.7,
+       31.75
+      ],
+      [
+       31.9,
+       31.75
+      ],
+      [
+       31.9,
+       31.25
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zone_id": "STS_KERCH",
+    "name": "Kerch Strait / Taman anchorage",
+    "citation": "Kavkaz/Taman anchorage transshipment of Russian products and grain (Reuters, Ukrainian GUR reporting)",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       36.3,
+       44.85
+      ],
+      [
+       36.9,
+       44.85
+      ],
+      [
+       36.9,
+       45.45
+      ],
+      [
+       36.3,
+       45.45
+      ],
+      [
+       36.3,
+       44.85
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zone_id": "STS_PRIMORSK_APP",
+    "name": "Gulf of Finland approaches to Primorsk / Ust-Luga",
+    "citation": "Loading approaches; transfers reported near Russian Baltic terminals (Lloyd's List, Finnish Border Guard reports)",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       27.8,
+       59.55
+      ],
+      [
+       28.95,
+       59.55
+      ],
+      [
+       28.95,
+       60.45
+      ],
+      [
+       27.8,
+       60.45
+      ],
+      [
+       27.8,
+       59.55
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "zone_id": "STS_KOLA",
+    "name": "Kola Bay / Murmansk anchorage",
+    "citation": "Reported floating-storage/transshipment of Arctic crude (Reuters, High North News)",
+    "note": "Generous bounding box drawn by hand from published reporting; refine against AIS density before relying on edges."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       32.8,
+       68.95
+      ],
+      [
+       33.6,
+       68.95
+      ],
+      [
+       33.6,
+       69.4
+      ],
+      [
+       32.8,
+       69.4
+      ],
+      [
+       32.8,
+       68.95
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

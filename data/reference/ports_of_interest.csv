@@ -1,0 +1,16 @@
+port_id,port_name,country,program_group,lat,lon,radius_nm,citation,verified
+RU_PRIMORSK,Primorsk,RU,russia,60.345,28.700,6,"Approximate terminal location; UN/LOCODE RUPRI; World Port Index (NGA Pub 150)",approx
+RU_USTLUGA,Ust-Luga,RU,russia,59.680,28.400,8,"UN/LOCODE RUULU; World Port Index (NGA Pub 150)",approx
+RU_VYSOTSK,Vysotsk,RU,russia,60.625,28.570,5,"UN/LOCODE RUVYS; World Port Index (NGA Pub 150)",approx
+RU_NOVOROSSIYSK,Novorossiysk (incl. Sheskharis & CPC SPM),RU,russia,44.700,37.800,10,"UN/LOCODE RUNVS; World Port Index (NGA Pub 150)",approx
+RU_TUAPSE,Tuapse,RU,russia,44.090,39.070,5,"UN/LOCODE RUTUA; World Port Index (NGA Pub 150)",approx
+RU_KOZMINO,Kozmino,RU,russia,42.730,133.030,6,"ESPO pipeline terminal near Nakhodka; UN/LOCODE RUKOZ",approx
+RU_MURMANSK,Murmansk (incl. Kola Bay transshipment),RU,russia,68.970,33.080,12,"UN/LOCODE RUMMK; World Port Index (NGA Pub 150)",approx
+RU_TAMAN,Taman,RU,russia,45.130,36.700,8,"UN/LOCODE RUTAM; World Port Index (NGA Pub 150)",approx
+IR_KHARG,Kharg Island,IR,iran,29.230,50.320,10,"UN/LOCODE IRKHK; World Port Index (NGA Pub 150)",approx
+IR_BANDARABBAS,Bandar Abbas,IR,iran,27.150,56.210,10,"UN/LOCODE IRBND; World Port Index (NGA Pub 150)",approx
+IR_JASK,Jask (Goreh-Jask terminal),IR,iran,25.640,57.770,10,"UN/LOCODE IRJSK; World Port Index (NGA Pub 150)",approx
+VE_JOSE,Jose Terminal,VE,venezuela,10.100,-64.850,6,"PDVSA Jose (Jose Antonio Anzoategui) terminal; World Port Index",approx
+VE_PUERTOLACRUZ,Puerto La Cruz,VE,venezuela,10.220,-64.630,6,"UN/LOCODE VEPLC; World Port Index (NGA Pub 150)",approx
+KP_NAMPO,Nampo,KP,dprk,38.730,125.380,8,"UN/LOCODE KPNAM; UN Panel of Experts (1718) reports",approx
+KP_CHONGJIN,Chongjin,KP,dprk,41.780,129.820,8,"UN/LOCODE KPCHO; UN Panel of Experts (1718) reports",approx
