@@ -100,5 +100,20 @@ def gisis(limit: int = 10) -> None:
     gisis_manual.run(limit)
 
 
+@app.command("archive-os")
+def archive_os(
+    statements: bool = typer.Option(None, "--statements/--no-statements",
+                                    help="Force or skip the weekly filtered statements copy (default: if due)"),
+    force: bool = typer.Option(False, "--force", help="Save every dataset even if its version is unchanged"),
+) -> None:
+    """Daily dated OpenSanctions archive (#16): FtM per dataset, maritime CSV, weekly filtered statements."""
+    from vrisk.ingest import os_archive
+
+    s = os_archive.run(statements=statements, force=force)
+    saved = [r["dataset"] for r in s["ftm"] if r["status"] == "saved"]
+    typer.echo(f"{s['date']}: saved {len(saved)}/{len(s['ftm'])} datasets ({', '.join(saved) or 'none changed'}); "
+               f"statements: {s.get('statements', {}).get('status', 'not due')}")
+
+
 if __name__ == "__main__":
     app()

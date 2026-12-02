@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily dated OpenSanctions archive (vessel-sanctions-risk #16)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/workspace/maritime-analysis
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/workspace/maritime-analysis/scripts/archive_opensanctions.sh
