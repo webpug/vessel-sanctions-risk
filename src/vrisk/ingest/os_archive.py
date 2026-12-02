@@ -4,7 +4,7 @@ OpenSanctions only serves the `latest` exports anonymously; dated history needs 
 So we keep our own copy, starting 2026-12-02:
 
 - daily: `entities.ftm.json` for every dataset the pipeline reads, plus its `index.json` (version, checksums) and
-  the `maritime` collection CSV. A dataset whose `version` hasn't changed since the last save is not stored again.
+  the `maritime` collection CSV. A dataset whose content checksum hasn't changed since the last save is not stored again.
 - weekly: the `default` collection statements export (9.6 GB), filtered to the same datasets plus the PSC
   inspection datasets and saved as zstd parquet. Statements carry `first_seen`/`last_seen`, so a weekly copy
   loses nothing the daily FtM files don't already hold; the daily files catch values that disappear.
@@ -91,7 +91,8 @@ def archive_ftm(day_dir: Path, versions: dict, force: bool = False) -> list[dict
         rec = {"dataset": ds, "version": version, "last_change": idx.get("last_change")}
         if res is None:
             rec["status"] = "no_ftm_export"
-        elif not force and versions.get(ds, {}).get("version") == version:
+        elif not force and res.get("checksum") and versions.get(ds, {}).get("checksum") == res["checksum"]:
+            # OpenSanctions bumps `version` on every export run, so compare content checksums instead.
             rec |= {"status": "unchanged", "saved_on": versions[ds]["saved_on"]}
         else:
             (day_dir / f"{ds}.index.json").write_text(json.dumps(idx, indent=1))
@@ -101,7 +102,7 @@ def archive_ftm(day_dir: Path, versions: dict, force: bool = False) -> list[dict
             # keep the file (it is still a real published state) and flag it.
             rec |= {"status": "saved", "sha1": sha1, "bytes": size,
                     "checksum_ok": res.get("checksum") in (None, sha1)}
-            versions[ds] = {"version": version, "saved_on": day_dir.name}
+            versions[ds] = {"version": version, "checksum": sha1, "saved_on": day_dir.name}
         _log(day_dir, rec)
         out.append(rec)
     return out
