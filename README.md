@@ -47,10 +47,41 @@ Accounts used **manually only** (no key, never scripted):
   GISIS forbids automated extraction.
 - **Equasis**: manual spot-checks only (≤ 50 vessels), hand-entered into `data/manual/`. Never scrape it.
 
-### 3. Build
+### 3. Get the data (S3)
+`data/raw/` and `data/processed/` are not in git (~156 GB). A full copy lives in a **private** S3 bucket,
+`s3://vessel-sanctions-risk-data-032798695459/maritime-analysis/data/` (region **us-east-2 only**; other regions are
+denied by account policy). Credentials come from 1Password through `op run --env-file=ops/aws.env`; if you have AWS
+keys another way, export `AWS_ACCESS_KEY_ID`/`AWS_SECRET_ACCESS_KEY` and add `OP=` to the commands.
+
+```bash
+make pull-data                                   # data/processed (≈0.4 GB): enough for Phase 5+ work
+make pull-data PULL="processed raw/opensanctions" # add more prefixes as needed
+make pull-raw SRC=gfw                            # one raw source (gfw 11 GB, opensanctions 9.7 GB, dma 126 GB)
+make push-data                                   # upload new outputs (never deletes remote files)
+```
+
+| Prefix | Size | Needed for |
+|---|---|---|
+| `processed/` | 0.4 GB | everything after Phase 4 (snapshots, model, app) |
+| `raw/opensanctions/` | 9.7 GB | rebuilding labels / PSC / company links |
+| `raw/opensanctions_archive/` | grows ~0.1–0.2 GB/week | our own dated OpenSanctions history (#16) |
+| `raw/gfw/` | 11 GB | rebuilding the universe and `behav_` features |
+| `raw/dma/` | 126 GB | rebuilding the Danish-strait features only |
+| `raw/{ofac_changes,wayback,imo,parismou}/` | small | labels, UA lead history, build years, Paris MoU lists |
+
+In a git worktree or fork session on the same machine, `ln -s <main checkout>/data/raw data/raw` (and the same for
+`processed`) is faster than pulling.
+
+**Dated OpenSanctions archive.** OpenSanctions only serves its latest exports for free, so we keep our own dated
+copies from 2026-12-02: `make archive-os` (run daily by the systemd user timer in `ops/systemd/`, see that folder)
+saves every dataset the pipeline reads whenever its version changed, plus a weekly filtered statements copy, into
+`data/raw/opensanctions_archive/<date>/`. Install the timer with
+`cp ops/systemd/* ~/.config/systemd/user/ && systemctl --user enable --now vrisk-archive-os.timer`.
+
+### 4. Build
 ```bash
 uv sync                 # pinned dependencies from uv.lock
-make test               # 40 offline tests, no keys needed
+make test               # 42 offline tests, no keys needed
 
 make data               # Phase 0: OpenSanctions, OFAC changes, Wayback CDX, GFW smoke test
 make labels             # Phase 1: listings, labels, first_designation
@@ -65,10 +96,11 @@ re-fetched unless you pass `FORCE=1` (`make data FORCE=1`) or `--force`. Request
 robots.txt, with one documented exemption for the OpenSanctions bulk prefix (see LICENSES.md). Processed tables are
 written to `data/processed/`. Neither directory is committed.
 
-### 4. Reproducibility caveats
+### 5. Reproducibility caveats
 - **OpenSanctions serves only its latest exports** (archives older than ~2 weeks need a commercial token). A rebuild
   today uses today's lists, so counts will differ slightly from STATUS.md, which was built from the 2026-10-18 export
-  (statements export 2026-10-30). Listing dates come from official sources (OFAC SDN Changes, EU/UK listing dates),
+  (statements export 2026-10-30). From 2026-12-02 our own dated copies in `raw/opensanctions_archive/` remove
+  this drift for later dates (#16). Listing dates come from official sources (OFAC SDN Changes, EU/UK listing dates),
   so labels for past designations are stable.
 - **GFW dataset versions are pinned** in `src/vrisk/ingest/gfw.py` (presence/identity `v4.0`, events `v5.0`). If GFW
   retires v4.0, the universe filter must be revisited (v5 renames vessel type OTHER to OTHER_NON_FISHING).
